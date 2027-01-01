@@ -5,7 +5,7 @@
 
 <div align="center">
 
-# hei.
+<img src="assets/hei.svg" alt="hei. 黑, meaning black" width="460" />
 
 **I build things that make Linux feel like home.**
 
